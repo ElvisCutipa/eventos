@@ -1,11 +1,61 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Detalle del evento | Eventos USFA</title><link rel="stylesheet" href="estilos.css"></head>
-<body><header class="encabezado"><div class="contenedor barra"><h2>Eventos USFA</h2>
-<nav><a href="index.html">Catálogo</a><a href="proponer.html">Proponer evento</a></nav></div></header>
-<main class="contenedor contenido"><section class="detalle-tarjeta">
-<div class="detalle-imagen" id="imagen"></div><div class="detalle-info">
-<span class="categoria" id="categoria"></span><h1 id="titulo">Feria de tecnología</h1><p id="descripcion"></p>
-<div class="datos-evento"><p><strong>Fecha: diciembre del 2026</strong> <span id="fecha"></span></p><p><strong>Lugar: Av. belisario salinas</strong> <span id="lugar"></span></p><p><strong>Organización: Universidad USFA</strong> </p></div>
-<a href="index.html" class="boton">← Volver al catálogo</a></div></section></main>
-<footer><p>Eventos © 2026 | Prototipo académico</p></footer><script src="script.js"></script></body></html>
+<html lang="es">
+<head>
+  <!-- Configuración básica de caracteres y diseño adaptable a móviles -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Título de la pestaña y enlace a la hoja de estilos -->
+  <title>Detalle del evento | Eventos USFA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Encabezado principal con el logo y menú de navegación -->
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <h2>Eventos USFA</h2>
+      <nav>
+        <a href="index.html">Catálogo</a>
+        <a href="proponer.html">Proponer evento</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido principal: tarjeta con la información detallada del evento -->
+  <main class="contenedor contenido">
+    <section class="detalle-tarjeta">
+      
+      <!-- Contenedor donde se cargará o mostrará la imagen del evento -->
+      <div class="detalle-imagen" id="imagen"></div>
+      
+      <!-- Bloque de textos y datos del evento -->
+      <div class="detalle-info">
+        <span class="categoria" id="categoria"></span>
+        <h1 id="titulo">Feria de tecnología</h1>
+        <p id="descripcion"></p>
+
+        <!-- Datos logísticos: fecha, ubicación y organizador -->
+        <div class="datos-evento">
+          <p><strong>Fecha:</strong> diciembre del 2026 <span id="fecha"></span></p>
+          <p><strong>Lugar:</strong> Av. Belisario Salinas <span id="lugar"></span></p>
+          <p><strong>Organización:</strong> Universidad USFA</p>
+        </div>
+
+        <!-- Botón para regresar a la página principal -->
+        <a href="index.html" class="boton">← Volver al catálogo</a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>Eventos © 2026 | Prototipo académico | La Paz - Bolivia </p>
+  </footer>
+
+  <!-- Enlace al archivo JavaScript para la funcionalidad dinámica -->
+  <script src="script.js"></script>
+
+</body>
+</html>
